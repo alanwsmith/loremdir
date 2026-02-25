@@ -3519,7 +3519,6 @@ swiss
 sarah
 clark
 labour
-hate
 terminal
 publishers
 nights
